@@ -38,7 +38,7 @@ def extract_keywords(text):
 
     keywords = extractor.extract_keywords(text)
 
-    return [keyword for keyword, score in keywords]
+    return [keyword for keyword, score in keywords[:5]]
 
 
 # 3. Text Summarization
