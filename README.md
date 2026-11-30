@@ -83,6 +83,14 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+### 5. Download NLTK resources
+
+Download the required NLTK tokenizer resource:
+
+```bash
+python -c "import nltk; nltk.download('punkt_tab')"
+```
+
 ## Running the API
 
 Start the Flask application:
